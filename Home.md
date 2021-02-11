@@ -1,4 +1,4 @@
-*** Toppick ***
+<h1> Toppick </h1>
 Equipo de ingenieros de sistemas encargados de desarrollar la aplicación Toppick.
 
 ## Integrantes 
