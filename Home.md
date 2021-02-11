@@ -1,4 +1,4 @@
-** Toppick **
+*** Toppick ***
 Equipo de ingenieros de sistemas encargados de desarrollar la aplicación Toppick.
 
 ## Integrantes 
