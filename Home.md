@@ -1,4 +1,4 @@
-<h1> Toppick </h1>
+<h1 style="font-size:100px"> Toppick </h1>
 Equipo de ingenieros de sistemas encargados de desarrollar la aplicación Toppick.
 
 ## Integrantes 
