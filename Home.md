@@ -16,7 +16,7 @@ Soy estudiante de Ingeniería de Sistemas, tengo 21 años y hago mi énfasis en 
 Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería electrónica, tengo 22 años y hago mi énfasis en computación gráfica. 
 
 ### Simón Dávila Saravia
-<br/> <a href="https://taladrofc.com/images/Simon_Davila_Jd.jpg"><img src="https://taladrofc.com/images/Simon_Davila_Jd.jpg" alt="imagen-simon" border="0" width="200px"></a>
+<a href="https://taladrofc.com/images/Simon_Davila_Jd.jpg"><img src="https://taladrofc.com/images/Simon_Davila_Jd.jpg" alt="imagen-simon" border="0" width="200px"></a><br/> 
 Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería de telecomunicaciones, tengo 22 años y hago mi énfasis en sistemas inteligentes.
 
 ### Juan Francisco Hammon Garzón 
