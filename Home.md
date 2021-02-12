@@ -20,8 +20,6 @@ Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería electrónica, 
 Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería de telecomunicaciones, tengo 22 años y hago mi énfasis en sistemas inteligentes.
 
 ### Juan Francisco Hammon Garzón 
-<img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t1.0-9/15203306_1387042067973555_34788505472491973_n.jpg?_nc_cat=110&ccb=3&_nc_sid=09cbfe&_nc_ohc=yLc5NwmI1OkAX-s-Qnk&_nc_oc=AQkvSW3H4rc4W1P_i1K0p9u5Mc2vwxi4AgHnx2uiM5z1UerY8DFCDoh-doYdZQF1pSA&_nc_ht=scontent.fbog4-1.fna&oh=b6b6498bbd6a487396a1bd04f016a3a4&oe=604AA201" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
-
 ![juan-hamon](https://github.com/juan-hamon.png)
 
 Soy estudiante de Ingeniería de Sistemas, tengo 21 años y hago mi énfasis en construcción de software y sistemas inteligentes. 
