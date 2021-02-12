@@ -18,7 +18,7 @@ Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería electrónica, 
 
 ### Simón Dávila Saravia
 <a href="https://taladrofc.com/images/Simon_Davila_Jd.jpg"><img src="https://taladrofc.com/images/Simon_Davila_Jd.jpg" alt="imagen-simon" border="0" width="200px"></a><br/> 
-Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería de telecomunicaciones, tengo 22 años y hago mi énfasis en sistemas inteligentes.
+22 años. Actualmente en octavo semestre de Ingeniería de Sistemas con énfasis en Sistemas Inteligentes y Construcción de Software, y en segundo semestre de Ingeniería de Telecomunicaciones y Redes de la Pontificia Universidad Javeriana. Vice Presidente del Club Deportivo Atlético Banfield desde el año 2019.
 
 ### Juan Francisco Hammon Garzón 
 <img src="https://github.com/juan-hamon.png" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
