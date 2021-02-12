@@ -5,7 +5,7 @@ Equipo de ingenieros de sistemas encargados de desarrollar la aplicación Toppic
 
 ### Gabriela María Camacho Montejo (Líder de calidad y manejo de riesgos)
 <img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t31.0-1/p200x200/16722393_1407558962650971_6834619230173975985_o.jpg?_nc_cat=101&ccb=3&_nc_sid=7206a8&_nc_ohc=UlMYPQTmBPIAX-X2wk3&_nc_ht=scontent.fbog4-1.fna&tp=6&oh=fe9865243f5a55c7bb7e105c1e5db267&oe=604C9F40" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
-Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo semestre hago mi énfasis en Computación Gráfica y Sistemas de  información y gestión. Nací y crecí en Bogotá, estudié mi primaria y bachillerato en el colegio San Bartolomé La Merced, graduándome en el año 2017. Mi colegio me permitió hacer conexión javeriana, en esta ví introducción a la ingeneria de sistmeas, la cual me ayudó para decidir estudiar Ingeniería de Sistemas.
+Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo semestre hago mi énfasis en Computación Gráfica y Sistemas de  información y gestión. Nací y crecí en Bogotá, estudié mi primaria y bachillerato en el colegio San Bartolomé La Merced, graduándome en el año 2017. Mi colegio me permitió hacer conexión javeriana, en esta ví introducción a la Ingenería de Sistemas, la cual me ayudó para decidir estudiar Ingeniería de Sistemas.
 
 ### Camilo Andres Buitrago Ladino (Líder de desarrollo)
 <img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t31.0-8/15774667_1891331744423366_3809359911651160222_o.jpg?_nc_cat=106&ccb=3&_nc_sid=09cbfe&_nc_ohc=ryQ3XsauV3YAX_bKmwW&_nc_ht=scontent.fbog4-1.fna&oh=0b71395f6634662cd15dd7b97f5c026a&oe=60497C07" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
@@ -26,4 +26,4 @@ Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo
 
 ### Juan Diego Campos Neira (Desarrollador)
 <a href="https://ibb.co/Z1C7S5Z"><img src="https://i.ibb.co/k6FvJjd/IMG-0297.jpg" alt="IMG-0297" border="0" width="200px"></a><br /><a target='_blank' href='https://es.imgbb.com/'></a><br/>
-Soy estudiante de ingeniería de sistemas, tengo 21 años y énfasis en contracción de software y computación gráfica.
+Soy estudiante de Ingeniería de Sistemas, tengo 21 años y énfasis en contracción de software y computación gráfica.
