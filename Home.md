@@ -9,7 +9,8 @@ Soy estudiante de Ingeniería de Sistemas, tengo 21 años y hago mi énfasis en 
 
 ### Camilo Andres Buitrago Ladino
 <img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t31.0-8/15774667_1891331744423366_3809359911651160222_o.jpg?_nc_cat=106&ccb=3&_nc_sid=09cbfe&_nc_ohc=ryQ3XsauV3YAX_bKmwW&_nc_ht=scontent.fbog4-1.fna&oh=0b71395f6634662cd15dd7b97f5c026a&oe=60497C07" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
-Soy estudiante de Ingeniería de Sistemas, tengo 21 años y hago mi énfasis en construcción de software. 
+Soy estudiante de Ingeniería de Sistemas de octavo semestre en la Pontificia Universidad Javeriana, tengo 21 años, soy de Bogota y hago mi énfasis en Construcción de Software 
+
 
 ### Julian Camilo Builes 
 <img src="https://scontent.fbog14-1.fna.fbcdn.net/v/t1.0-9/34557763_10216312428547211_737354822826590208_n.jpg?_nc_cat=110&ccb=3&_nc_sid=09cbfe&_nc_ohc=qx1Rk8ZPlUwAX9e1w5K&_nc_ht=scontent.fbog14-1.fna&oh=069f9d7b4f4f6e904e02531389c74013&oe=604B9DB4" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
