@@ -5,12 +5,11 @@ Equipo de ingenieros de sistemas encargados de desarrollar la aplicación Toppic
 
 ### Gabriela María Camacho Montejo 
 <img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t31.0-1/p200x200/16722393_1407558962650971_6834619230173975985_o.jpg?_nc_cat=101&ccb=3&_nc_sid=7206a8&_nc_ohc=UlMYPQTmBPIAX-X2wk3&_nc_ht=scontent.fbog4-1.fna&tp=6&oh=fe9865243f5a55c7bb7e105c1e5db267&oe=604C9F40" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
-Soy estudiante de Ingeniería de Sistemas, tengo 21 años y hago mi énfasis en computación gráfica. 
+Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo semestre hago mi énfasis en Computación Gráfica y Sistemas de  información y gestión. Nací y crecí en Bogotá, estudié mi primaria y bachillerato en el colegio San Bartolomé La Merced, graduándome en el año 2017. Mi colegio me permitió hacer conexión javeriana, en esta ví introducción a la ingeneria de sistmeas, la cual me ayudó para decidir estudiar Ingeniería de Sistemas.
 
 ### Camilo Andres Buitrago Ladino
 <img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t31.0-8/15774667_1891331744423366_3809359911651160222_o.jpg?_nc_cat=106&ccb=3&_nc_sid=09cbfe&_nc_ohc=ryQ3XsauV3YAX_bKmwW&_nc_ht=scontent.fbog4-1.fna&oh=0b71395f6634662cd15dd7b97f5c026a&oe=60497C07" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
-Soy estudiante de Ingeniería de Sistemas de octavo semestre en la Pontificia Universidad Javeriana, tengo 21 años, soy de Bogota y hago mi énfasis en Construcción de Software 
-
+Soy estudiante de Ingeniería de Sistemas, tengo 21 años y hago mi énfasis en construcción de software.
 
 ### Julian Camilo Builes 
 <img src="https://scontent.fbog14-1.fna.fbcdn.net/v/t1.0-9/34557763_10216312428547211_737354822826590208_n.jpg?_nc_cat=110&ccb=3&_nc_sid=09cbfe&_nc_ohc=qx1Rk8ZPlUwAX9e1w5K&_nc_ht=scontent.fbog14-1.fna&oh=069f9d7b4f4f6e904e02531389c74013&oe=604B9DB4" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
