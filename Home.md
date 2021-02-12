@@ -20,8 +20,7 @@ Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería electrónica, 
 Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería de telecomunicaciones, tengo 22 años y hago mi énfasis en sistemas inteligentes.
 
 ### Juan Francisco Hammon Garzón 
-![juan-hamon](https://github.com/juan-hamon.png)
-
+<img src="https://github.com/juan-hamon.png" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
 Soy estudiante de Ingeniería de Sistemas de octavo semestre en la Pontificia Universidad Javeriana y hago mi énfasis en Construcción de Software y Sistemas Inteligentes. Nací en Bogotá y llevo viviendo allí desde entonces, estudié mi primaria y bachillerato en el colegio San Bartolomé La Merced, graduándome del mismo en el año 2017. Mi colegio me permitió ver una materia de universidad estando en grado 11 y fue con eso que me adentré al mundo de la ingeniería de sistemas, viendo la materia de pensamiento algorítmico; a partir de entonces, empecé mi estudio dentro de la universidad Javeriana.
 
 ### Juan Diego Campos Neira
