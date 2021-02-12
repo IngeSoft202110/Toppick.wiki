@@ -20,7 +20,7 @@ Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería electrónica, 
 22 años. Actualmente en octavo semestre de Ingeniería de Sistemas con énfasis en Sistemas Inteligentes y Construcción de Software, y en segundo semestre de Ingeniería de Telecomunicaciones y Redes de la Pontificia Universidad Javeriana. Vice Presidente del Club Deportivo Atlético Banfield desde el año 2019.
 
 
-### Juan Francisco Hammon Garzón (Líder de proyecto)
+### Juan Francisco Hamón Garzón (Líder de proyecto)
 <img src="https://github.com/juan-hamon.png" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
 Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo semestre en la Pontificia Universidad Javeriana y hago mi énfasis en Construcción de Software y Sistemas Inteligentes. Nací en Bogotá y llevo viviendo allí desde entonces, estudié mi primaria y bachillerato en el colegio San Bartolomé La Merced, graduándome del mismo en el año 2017. Mi colegio me permitió ver una materia de universidad estando en grado 11 y fue con eso que me adentré al mundo de la ingeniería de sistemas, viendo la materia de pensamiento algorítmico; a partir de entonces, empecé mi estudio dentro de la universidad Javeriana.
 
