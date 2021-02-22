@@ -27,4 +27,4 @@ Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo
 
 ### Juan Diego Campos Neira (Desarrollador)
 <a href="https://ibb.co/Z1C7S5Z"><img src="https://i.ibb.co/k6FvJjd/IMG-0297.jpg" alt="IMG-0297" border="0" width="200px"></a><br /><a target='_blank' href='https://es.imgbb.com/'></a><br/>
-Soy estudiante de Ingeniería de Sistemas, tengo 21 años y énfasis en contracción de software y computación gráfica.
+Soy estudiante de Ingeniería de Sistemas, tengo 21 años y actualmente me encuentro cursando mi octavo semestre, terminé mi énfasis en computación gráfica y en este momento estoy realizando el énfasis de construcción de software. Me apasiona la carrera y me gusta bailar, por lo que hago parte de una compañía de danza urbana llamada Life Elements.
