@@ -4,7 +4,7 @@ Equipo de ingenieros de sistemas encargados de desarrollar la aplicación Toppic
 ## Integrantes 
 
 ### Gabriela María Camacho Montejo (Líder de calidad y manejo de riesgos)
-<img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t31.0-1/p200x200/16722393_1407558962650971_6834619230173975985_o.jpg?_nc_cat=101&ccb=3&_nc_sid=7206a8&_nc_ohc=UlMYPQTmBPIAX-X2wk3&_nc_ht=scontent.fbog4-1.fna&tp=6&oh=fe9865243f5a55c7bb7e105c1e5db267&oe=604C9F40" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
+<img src="https://github.com/GabrielaCamacho10.png" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
 Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo semestre hago mi énfasis en Computación Gráfica y Sistemas de  información y gestión. Nací y crecí en Bogotá, estudié mi primaria y bachillerato en el colegio San Bartolomé La Merced, graduándome en el año 2017. Mi colegio me permitió hacer conexión javeriana, en esta ví introducción a la Ingenería de Sistemas, la cual me ayudó para decidir estudiar Ingeniería de Sistemas.
 
 ### Camilo Andres Buitrago Ladino (Líder de desarrollo)
