@@ -12,7 +12,7 @@ Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo
 Soy estudiante de Ingeniería de Sistemas de octavo semestre en la Pontificia Universidad Javeriana, tengo 21 años, soy de Bogotá y hago mi énfasis en Construcción de Software.
 
 ### Julian Camilo Builes Serrano (Desarrollador)
-![](https://scontent.fbog14-1.fna.fbcdn.net/v/t1.6435-9/34557763_10216312428547211_737354822826590208_n.jpg?_nc_cat=110&ccb=1-3&_nc_sid=09cbfe&_nc_eui2=AeGtQELxdF1wusde7oq2h-0i-a-AW6hJhbD5r4BbqEmFsA_EeTw8Y0SaSIUaxIYY4Ao&_nc_ohc=fbCuuAHmGloAX-qU2QM&_nc_ht=scontent.fbog14-1.fna&oh=4a1d91eb659a77ff55a3f01c3c534f7a&oe=609C74E2)
+<img src="https://scontent.fbog14-1.fna.fbcdn.net/v/t1.6435-9/34557763_10216312428547211_737354822826590208_n.jpg?_nc_cat=110&ccb=1-3&_nc_sid=09cbfe&_nc_eui2=AeGtQELxdF1wusde7oq2h-0i-a-AW6hJhbD5r4BbqEmFsA_EeTw8Y0SaSIUaxIYY4Ao&_nc_ohc=fbCuuAHmGloAX-qU2QM&_nc_ht=scontent.fbog14-1.fna&oh=4a1d91eb659a77ff55a3f01c3c534f7a&oe=609C74E2" alt="IMG-0297" border="0" width="200px">
 <br /> <br/>
 Soy estudiante de Ingeniería de Sistemas y doble con Ingeniería electrónica, tengo 22 años y hago mi énfasis en computación gráfica. Soy amante a la música y a el deporte, toco guitarra y ukelele. Me gradué del colegio Calasanz Bogotá en el año 2016, pero inicie mi ciclo en la universidad Javeriana en el 2017-30, debido a que realice un viaje a Estados unidos para perfeccionar mi ingles.
 En este proyecto voy a ser desarrollador. 
