@@ -8,7 +8,7 @@ Equipo de ingenieros de sistemas encargados de desarrollar la aplicación Toppic
 Actualmente tengo 21 años y soy estudiante de Ingeniería de Sistemas de octavo semestre hago mi énfasis en Computación Gráfica y Sistemas de  información y gestión. Nací y crecí en Bogotá, estudié mi primaria y bachillerato en el colegio San Bartolomé La Merced, graduándome en el año 2017. Mi colegio me permitió hacer conexión javeriana, en esta ví introducción a la Ingenería de Sistemas, la cual me ayudó para decidir estudiar Ingeniería de Sistemas.
 
 ### Camilo Andres Buitrago Ladino (Líder de desarrollo)
-<img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t31.0-8/15774667_1891331744423366_3809359911651160222_o.jpg?_nc_cat=106&ccb=3&_nc_sid=09cbfe&_nc_ohc=ryQ3XsauV3YAX_bKmwW&_nc_ht=scontent.fbog4-1.fna&oh=0b71395f6634662cd15dd7b97f5c026a&oe=60497C07" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
+<img src="https://scontent.fbog4-1.fna.fbcdn.net/v/t31.18172-8/15774667_1891331744423366_3809359911651160222_o.jpg?_nc_cat=106&ccb=1-3&_nc_sid=09cbfe&_nc_ohc=c11ppjMlSiIAX_1D6Zq&_nc_ht=scontent.fbog4-1.fna&oh=650f2615e4c9ae4e3bf88054ff25bcff&oe=609DA6BD" alt="IMG-0297" border="0" width="200px"> <br /> <br/>
 Soy estudiante de Ingeniería de Sistemas de octavo semestre en la Pontificia Universidad Javeriana, tengo 21 años, soy de Bogotá y hago mi énfasis en Construcción de Software.
 
 ### Julian Camilo Builes Serrano (Desarrollador)
